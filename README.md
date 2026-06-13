@@ -1,5 +1,6 @@
 <h1 align="center">👾 Hey, I'm Utkarsh — <code>codeuv30</code></h1>
 <h3 align="center">Fullstack Developer · India 🇮🇳</h3>
+<p align="center">⚡ <strong>Hardcore Backend Developer</strong></p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=codeuv30&label=Profile+views&color=58a6ff&style=flat-square" alt="codeuv30" />
@@ -12,12 +13,12 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Node.js-Expert-3fb950?style=for-the-badge&logo=node.js&logoColor=white&labelColor=0d1117" />
   <img src="https://img.shields.io/badge/Express.js-Expert-3fb950?style=for-the-badge&logo=express&logoColor=white&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/MongoDB-Advanced-f0883e?style=for-the-badge&logo=mongodb&logoColor=white&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/React-Advanced-58a6ff?style=for-the-badge&logo=react&logoColor=white&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/Redux-Advanced-bc8cff?style=for-the-badge&logo=redux&logoColor=white&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/MongoDB-Proficient-f0883e?style=for-the-badge&logo=mongodb&logoColor=white&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/React-Proficient-58a6ff?style=for-the-badge&logo=react&logoColor=white&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/Redux-Proficient-bc8cff?style=for-the-badge&logo=redux&logoColor=white&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/SCSS-Proficient-cc6699?style=for-the-badge&logo=sass&logoColor=white&labelColor=0d1117" />
   <img src="https://img.shields.io/badge/Docker-Learning-39d0d8?style=for-the-badge&logo=docker&logoColor=white&labelColor=0d1117" />
   <img src="https://img.shields.io/badge/Kubernetes-Learning-39d0d8?style=for-the-badge&logo=kubernetes&logoColor=white&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/Redis-Proficient-bc8cff?style=for-the-badge&logo=redis&logoColor=white&labelColor=0d1117" />
 </p>
 
 ---
@@ -25,9 +26,9 @@
 ## 🛠️ Tech Stack
 
 ```text
-Backend     →  Node.js · Express.js · Redis
-Frontend    →  React · Redux · HTML5 · CSS3 · Sass · Tailwind
-Database    →  MongoDB
+Backend     →  Node.js · Express.js
+Database    →  MongoDB  (aggregations, pipelines, ecommerce-scale)
+Frontend    →  React · Redux · SCSS · Tailwind · HTML5
 DevOps      →  Docker · Kubernetes · Git  (actively learning)
 Testing     →  Jest
 ```
@@ -40,7 +41,7 @@ Testing     →  Jest
 - 🌱 Currently levelling up in **DevOps**
 - 💬 Ask me anything about **Express.js**
 - 📫 Reach me at **codeuv30@gmail.com**
-- 🤝 Open to collaborations on MERN stack projects
+- ⚡ Backend-first developer — I obsess over APIs, databases & server architecture
 
 ---
 
